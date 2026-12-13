@@ -2,7 +2,9 @@
 
 **简体中文** · 小米平板 6 Pro（代号 **`liuqin`**，高通 **SM8475** / 骁龙 8+ Gen1）的 UniXNU UEFI 固件仓库。
 
-本仓库基于 [uefi-pong](https://github.com/Chengdong-Yu/uefi-pong)（Nothing Phone (2)，同为 SM8475）派生，在 `liuqin` 分支新增了 `Platforms/Xiaomi/liuqinPkg` 板级包，并与设备仓库 [UniXNU-liuqin](https://github.com/document97/UniXNU-liuqin) 配套，已在真机上成功引导至原生 2.8K iPadOS 18.7.10 桌面。
+本仓库基于 [uefi-pong](https://github.com/Chengdong-Yu/uefi-pong)（Nothing Phone (2)，同为 SM8475）派生，在 `liuqin` 分支新增了 `Platforms/Xiaomi/liuqinPkg` 板级包，并与设备仓库 [UniXNU-liuqin](https://github.com/document97/UniXNU-liuqin) 配套，用于小米平板 6 Pro 的实验性 UniXNU / iPadOS 18 引导验证（整体仍处于早期实验阶段，远不可日用，具体限制见设备仓库 README）。
+
+> **硬件配置说明**：当前仅在 **`8 GB RAM + 128 GB UFS`（CSOT 屏幕面板，MIUI `V14.0.9.0.TMYCNXM` 基线）** 真机上验证；其他内存/存储组合（如 `8+256`、`12+256`、`12+512`）或其他屏幕批次请自行核对内存表与分区配置后再适配。
 
 ## liuqin 板级配置要点
 
